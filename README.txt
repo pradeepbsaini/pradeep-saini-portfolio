@@ -1,0 +1,1 @@
+Only the section heading 'Internship Experience' was changed to 'Internship'. All other portfolio content and design are preserved. The portrait remains embedded in index.html.
